@@ -38,7 +38,8 @@ Rides declined steeply in March and have rebounded, but nowhere near the levels 
 * Since COVID-19, some of the most popular stations are farther from downtown. A few are located close to parks, including Golden Gate Park and Dolores Park.
 
 ### III. Since COVID-19, more rides occur on weekend days than weekdays, contrary to before COVID-19.
-![rides_day_before_covid] (https://github.com/kailinkoch/baywheelsproject/blob/master/charts/baywheels_rides_by_dayofweek_before_covid19_2020.png)
+
+![rides_day_before_covid](https://github.com/kailinkoch/baywheels-project/blob/master/charts/baywheels_rides_by_dayofweek_before_covid19_2020.png)
 ![rides_day_since_covid](https://github.com/kailinkoch/baywheels-project/blob/master/charts/baywheels_rides_by_dayofweek_since_covid19_2020.png)
 >![avg_daily_rides_day](https://github.com/kailinkoch/baywheels-project/blob/master/charts/avg_daily_rides_day_type.png)
 * Since COVID-19, weekday rides are less prevalent than weekend day rides.The daily ride average is higher for a week day than a weekend day before COVID-19.
