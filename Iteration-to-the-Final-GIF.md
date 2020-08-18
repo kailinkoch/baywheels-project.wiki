@@ -28,6 +28,7 @@
 ### pros
 * now focused specifically on zips in SF. At this scale, can see more meaningful variation
 * cutting the data by week rather than by day made it easier to see COVID related changes (rather than variation between week days vs weekend days)
+* changed image sizing so it's not so boxy
 
 ### cons
 * the week labels aren't very helpful (what is 'week 1'?)
